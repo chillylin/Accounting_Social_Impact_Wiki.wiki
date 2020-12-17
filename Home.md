@@ -4,7 +4,7 @@ The aim is to promoting collaboration on social impact related accounting resear
 
 Main topics:
 
-
+testing
 
 Recent news:
 
